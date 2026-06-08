@@ -1,58 +1,65 @@
-# PrathmeshBhatt44-WQ
-# Hi 👋 I'm Prathmesh Bhatt
+<h1 align="center">Hi 👋, I'm Prathmesh Bhatt</h1>
 
-💻 B.Tech CSE Student  
-🎮 Gamer + Developer  
-🤖 AI & React Enthusiast  
-🚗 Building Smart Parking AI Systems  
-📍 Udaipur, Rajasthan  
+<h3 align="center">
+B.Tech CSE Student | Full Stack Developer | AI Enthusiast
+</h3>
 
 ---
 
-# 🚀 Tech Stack
+## 👨‍💻 About Me
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
-
-![Appwrite](https://img.shields.io/badge/Appwrite-f02e65?style=for-the-badge&logo=appwrite&logoColor=white)
+- 🎓 B.Tech in Computer Science & Engineering
+- 💻 Passionate about Full Stack Development and AI
+- 🚗 Currently building Smart Parking AI Systems
+- 🎮 Interested in Gaming Technology and Analytics
+- 🌱 Learning Advanced React, Backend Systems, and DevOps
 
 ---
 
-# 🌟 Featured Projects
+## 🚀 Tech Stack
 
-## 🚗 Smart Parking AI
-AI-powered smart parking system using OpenCV, Python, and React for real-time slot detection and parking management.
-
-## 🎮 GamerOps
-Gaming management platform with tournaments and team systems.
-
-## 🔫 BGMI OPS
-BGMI strategy planner and analytics dashboard.
-
-## 🏋️ Fitness Tracker
-Track workouts, calories, and progress with modern UI.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,js,python,cpp,firebase,appwrite,nodejs,mongodb,git,github,vscode" />
+</p>
 
 ---
 
-# 📊 GitHub Stats
+## 📌 Featured Projects
 
-![Prathmesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=prathmeshbhatt44-wq&show_icons=true&theme=tokyonight)
+### 🚗 Smart Parking AI
+AI-powered parking management system using Python, OpenCV, and React for real-time slot detection and monitoring.
+
+### 🎮 GamerOps
+Gaming management platform with tournament systems, analytics, and responsive UI.
+
+### 🔫 BGMI OPS
+Strategy planning and gameplay analytics dashboard for BGMI players.
+
+### 🏋️ Fitness Tracker
+Modern fitness tracking application with workout and progress management.
 
 ---
 
-# 🔥 Contribution Streak
+## 📊 GitHub Statistics
 
-![GitHub Streak](https://streak-stats.demolab.com?user=prathmeshbhatt44-wq&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prathmeshbhatt44-wq&show_icons=true&theme=github_dark&hide_border=true" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=prathmeshbhatt44-wq&theme=github-dark&hide_border=true"/>
+</p>
 
 ---
 
-# 👀 Profile Views
+## 📫 Connect With Me
 
-![](https://komarev.com/ghpvc/?username=prathmeshbhatt44-wq&color=blueviolet)
+- GitHub: https://github.com/prathmeshbhatt44-wq
+- LinkedIn: https://www.linkedin.com/in/prathmesh-bhattt-375879288?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Portfolio: Add your portfolio link here
+
+---
+
+<p align="center">
+  Building impactful projects with clean design and scalable technology.
+</p>
